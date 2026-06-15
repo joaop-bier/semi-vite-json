@@ -1,0 +1,24 @@
+[
+    {
+        "id": 1,
+        "name": "Produto 1",
+        "desc": "Muito bom",
+        "value":100.00,
+        "image":"/img_01.jpg"
+    },
+    {
+       "id": 2,
+        "name": "Produto 2",
+        "desc": "Muito ruim",
+        "value":30.00,
+        "image":"/img_02.webp" 
+    },
+    {
+        "id": 3,
+        "name": "Produto 3",
+        "desc": "Muito caro",
+        "value":300.00,
+        "image":"../public/img_03.webp"
+    }
+    
+]
